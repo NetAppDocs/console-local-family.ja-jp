@@ -22,6 +22,10 @@ product-family:
     url: "../data-services-backup-recovery/index.html"
     summary: ONTAPリソースを保護および回復します。
     tags: all, data services
+  - title: NetApp Disaster Recovery
+    url: "../data-services-disaster-recovery/index.html"
+    summary: VMwareワークロード向けに、包括的な災害対策ソリューションを実行してください。
+    tags: all, data services
   - title: NetApp Console ローカルデプロイメント API ドキュメント
     url: "../console-local-automation/index.html"
     summary: NetApp Console ローカルデプロイメント API を使用して、NetApp Console のローカルデプロイメントとストレージリソースをプログラムで管理・運用します。
